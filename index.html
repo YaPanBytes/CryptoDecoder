@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel Decoder | DA-II</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <header>
+            <h1>> SENTINEL_DECODER_V1.0</h1>
+            <p class="status-bar">STATUS: <span class="blink">LISTENING</span> | LOCATION: VIT_VELLORE</p>
+        </header>
+
+        <main>
+            <section class="input-area">
+                <label for="cipherInput">// INPUT_ENCODED_STRING:</label>
+                <textarea id="cipherInput" placeholder="Paste Base64, Hex, or Caesar cipher here..."></textarea>
+            </section>
+
+            <section class="output-area">
+                <label>// DETECTION_STREAM:</label>
+                <div id="resultsWrapper">
+                    <div class="placeholder-text">Waiting for input data...</div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

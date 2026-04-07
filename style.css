@@ -1,0 +1,103 @@
+:root {
+    --bg-color: #0d0d0d;
+    --text-green: #00ff41; /* Classic Matrix Green */
+    --border-blue: #008f11;
+    --accent-red: #ff3e3e;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-green);
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+.terminal-container {
+    border: 1px solid var(--text-green);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+}
+
+header {
+    border-bottom: 1px solid var(--text-green);
+    margin-bottom: 20px;
+}
+
+.blink {
+    animation: blinker 1.5s linear infinite;
+    font-weight: bold;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    background: #1a1a1a;
+    border: 1px solid var(--text-green);
+    color: var(--text-green);
+    padding: 10px;
+    font-family: inherit;
+    resize: none;
+    outline: none;
+}
+
+textarea:focus {
+    box-shadow: 0 0 10px var(--text-green);
+}
+
+.output-area {
+    margin-top: 30px;
+}
+
+#resultsWrapper {
+    margin-top: 10px;
+    min-height: 100px;
+}
+
+/* Style for the cards we will create in JS */
+.result-card {
+    border: 1px solid #444;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #151515;
+}
+
+.method-tag {
+    font-weight: bold;
+    color: #fff;
+    background: var(--border-blue);
+    padding: 2px 8px;
+    font-size: 0.8rem;
+}
+
+.hit {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: bold;
+    border-left: 3px solid var(--text-green);
+    padding-left: 5px;
+}
+
+.decoded-text {
+    word-wrap: break-word;
+    white-space: pre-wrap; /* Keeps the line breaks from our Caesar loop */
+    line-height: 1.4;
+}
+.copy-btn {
+    background: transparent;
+    border: 1px solid var(--text-green);
+    color: var(--text-green);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.7rem;
+}
+.copy-btn:hover {
+    background: var(--text-green);
+    color: black;
+}
